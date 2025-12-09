@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "623154571660",
+    "project_id": "love-f3012",
+    "storage_bucket": "love-f3012.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623154571660:android:12133b5fe58c3c850a0ea9",
+        "android_client_info": {
+          "package_name": "com.example.arroz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcXj_9XKneLKNke6SPgrq2ICGOlnOcegs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:623154571660:android:b0680d0e6d254c350a0ea9",
+        "android_client_info": {
+          "package_name": "com.master.neuro"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcXj_9XKneLKNke6SPgrq2ICGOlnOcegs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
